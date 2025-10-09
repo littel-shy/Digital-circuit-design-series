@@ -1,0 +1,60 @@
+### Custom WaveView ADV log file, revision Q-2020.03-SP2-2 (build Oct 29, ) ###
+### created at 17:35:24 on Thu Oct  9 2025 (Linux AMD64) ###
+### Host Name: 2025-ee213sj2-fn01   User ID: centos   PID: 17163   ###
+wv_start_log
+# (0) running in waveview only mode
+# (0) SW_SX_PERL_LIB defined
+# (0) SW_SX_TCL_LIB defined
+# (0) HOME defined
+wv_move_window {Custom WaveView} {} 0 28
+wv_select_window {Custom WaveView} 
+wv_move_window {Custom WaveView} {} -40 70
+wv_move_window {Custom WaveView} {} -67 127
+wv_move_window {Custom WaveView} {} -83 178
+wv_move_window {Custom WaveView} {} -94 217
+wv_move_window {Custom WaveView} {} -99 239
+wv_move_window {Custom WaveView} {} -102 258
+wv_move_window {Custom WaveView} {} -104 275
+wv_move_window {Custom WaveView} {} -108 302
+wv_move_window {Custom WaveView} {} -110 335
+wv_move_window {Custom WaveView} {} -106 374
+wv_move_window {Custom WaveView} {} -98 417
+wv_move_window {Custom WaveView} {} -89 461
+wv_move_window {Custom WaveView} {} -78 499
+wv_move_window {Custom WaveView} {} -72 524
+wv_move_window {Custom WaveView} {} -68 536
+wv_move_window {Custom WaveView} {} -64 547
+wv_move_window {Custom WaveView} {} -62 554
+wv_move_window {Custom WaveView} {} -62 555
+wv_move_window {Custom WaveView} {} -62 556
+wv_move_window {Custom WaveView} {} -61 556
+wv_move_window {Custom WaveView} {} -53 528
+wv_move_window {Custom WaveView} {} -42 434
+wv_move_window {Custom WaveView} {} -45 303
+wv_move_window {Custom WaveView} {} -30 212
+wv_move_window {Custom WaveView} {} -8 149
+wv_move_window {Custom WaveView} {} 0 120
+wv_move_window {Custom WaveView} {} 0 118
+wv_move_window {Custom WaveView} {} 0 119
+wv_move_window {Custom WaveView} {} 0 120
+wv_select_window {Custom WaveView} 
+wv_press_tool_button {Custom WaveView} {} {RecentFile2} 
+wv_expand_tree_item {Custom WaveView} {} {hierview} {D0:3nm_output.tr0(0)} {+sep=@}
+wv_select_tree_item {Custom WaveView} {} {hierview} {D0:3nm_output.tr0(0)@toplevel(0)} {0} {+sep=@}
+wv_select_list_item {Custom WaveView} {} {sigview} {input} 3
+wv_dclick_list_item {Custom WaveView} {} {sigview} {input} 3
+wv_select_list_item {Custom WaveView} {} {sigview} {output} 4
+wv_dclick_list_item {Custom WaveView} {} {sigview} {output} 4
+wv_move_window {Custom WaveView} {} 0 119
+wv_move_window {Custom WaveView} {} 0 103
+wv_move_window {Custom WaveView} {} 0 72
+wv_move_window {Custom WaveView} {} 0 64
+wv_move_window {Custom WaveView} {} 0 55
+wv_move_window {Custom WaveView} {} 0 51
+wv_move_window {Custom WaveView} {} 0 48
+wv_move_window {Custom WaveView} {} 0 40
+wv_move_window {Custom WaveView} {} 0 36
+wv_move_window {Custom WaveView} {} 0 33
+wv_move_window {Custom WaveView} {} 0 29
+wv_move_window {Custom WaveView} {} 0 28
+wv_select_window {Custom WaveView} 

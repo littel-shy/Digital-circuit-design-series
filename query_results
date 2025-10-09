@@ -1,0 +1,4 @@
+mgc_rve_context_lcv "EE213_45nm_lab1" "inverter" "layout" 2000
+mgc_rve_delete_markers
+me 2 6.8875 -3.5915 6.8875 -3.5325 6.92 -3.535 6.92 -3.5325
+mgc_rve_zoom 6.881 -3.604 6.9265 -3.52 1

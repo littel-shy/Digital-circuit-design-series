@@ -1,0 +1,5 @@
+# Automagically generated file: Please do not edit!
+pex_PexParam RUNDIR /home/centos/EE213
+pex_PexParam PEXDIR svdb/pex.db
+pex_PexParam SVDBDIR svdb
+pex_PexParam LAYOUT_PRIMARY inverter

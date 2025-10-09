@@ -1,0 +1,28 @@
+************************************************************************
+* auCdl Netlist:
+* 
+* Library Name:  EE213_45nm_lab1
+* Top Cell Name: inverter
+* View Name:     schematic
+* Netlisted on:  Oct  9 10:40:03 2025
+************************************************************************
+
+*.EQUATION
+*.SCALE METER
+*.MEGA
+.PARAM
+
+
+
+************************************************************************
+* Library Name: EE213_45nm_lab1
+* Cell Name:    inverter
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT inverter GND INPUT OUTPUT VDD
+*.PININFO GND:I INPUT:I OUTPUT:I VDD:I
+MM0 OUTPUT INPUT VDD VDD PMOS_VTL W=400n L=50n m=1
+MM1 OUTPUT INPUT GND GND NMOS_VTL W=400n L=50n m=1
+.ENDS
+

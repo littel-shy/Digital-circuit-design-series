@@ -1,0 +1,8 @@
+CADENCE IHNL11140
+$model
+EE213_45nm_lab1/inverter/schematic inverter
+$endmodel
+$net
+$endnet
+$param
+$endparam

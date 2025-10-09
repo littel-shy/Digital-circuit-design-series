@@ -1,0 +1,9 @@
+# Automagically generated file: Please do not edit!
+lvs_LvsOutFile RUNDIR /home/centos/EE213
+lvs_LvsfVersion 2
+lvs_LvsInputSummary {0 0 0}
+lvs_LvsComparisonSummary {3 0 0 0}
+lvs_LvsOutFile LVS_REPORT inverter.lvs.report
+lvs_LvsOutFile SOURCE_NETLIST /home/centos/EE213/inverter.src.net
+lvs_LvsOutFile RULES_FILE /home/centos/EE213/_calibreLVS.rul_
+lvs_LvsRunTimes 1759977604 1759977604

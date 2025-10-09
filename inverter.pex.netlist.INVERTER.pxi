@@ -1,0 +1,8 @@
+* File: inverter.pex.netlist.INVERTER.pxi
+* Created: Tue Oct  7 16:55:07 2025
+* 
+cc_1 OUTPUT INPUT 0.0308016f
+cc_2 OUTPUT GND 0.0702785f
+cc_3 OUTPUT VDD 0.0702057f
+cc_4 INPUT GND 0.0142997f
+cc_5 INPUT VDD 0.0116539f

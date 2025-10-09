@@ -1,0 +1,8 @@
+//OK 
+//NUMBER_OF_HEADER_LINES: 6
+//VERSION: 1
+//TOKEN_DELIMITER: "
+//TOKEN_SEPARATOR: " "
+//FORMAT: "time" "calibre version" "command line"
+"Tue Oct  7 16:55:05 2025 " "v2016.4_38.25" "-xrc -pdb -c -turbo 1 /home/centos/EE213/_calibrexRC.rul_"
+"Tue Oct  7 16:55:07 2025 " "v2016.4_38.25" "-xrc -fmt -c /home/centos/EE213/_calibrexRC.rul_"
