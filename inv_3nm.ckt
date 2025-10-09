@@ -1,0 +1,33 @@
+** Generated for: hspiceD
+** Generated on: Oct  8 11:25:50 2025
+** Design library name: EE213_45nm_lab1
+** Design cell name: inverter_3nm_testbench
+** Design view name: schematic
+
+
+
+.TEMP 25.0
+.OPTION
++    ARTIST=2
++    INGOLD=2
++    PARHIER=LOCAL
++    PSF=2
+
+** Library name: EE213_45nm_lab1
+** Cell name: inverter_3nm
+** View name: schematic
+.subckt inverter_3nm gnd input output vdd
+m0 output input gnd gnd nfet
++ noise=0 nfin=2 adej=608e-18 asej=608e-18 pdej=168e-9 psej=168e-9 off=0
+m1 output input vdd vdd pfet
+.ends inverter_3nm
+** End of subcircuit definition.
+
+** Library name: EE213_45nm_lab1
+** Cell name: inverter_3nm_testbench
+** View name: schematic
+xi0 0 input output vdd inverter_3nm
+c0 output 0 1e-15
+v0 vdd 0 DC=vdd_val
+v1 input 0 PULSE 0 vdd_val 0 10e-12 10e-12 1e-9 2e-9
+

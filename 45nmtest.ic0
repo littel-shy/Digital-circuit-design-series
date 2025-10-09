@@ -1,0 +1,17 @@
+* "simulator" "HSPICE" 
+* "version" "O-2018.09-SP1-1 linux64"
+* "format" "HSP"
+* "rundate" "12:32:51 09/25/2025 "
+* "netlist" "input.sp "
+* "runtitle" "**inverter**"
+* time =  0.000e+00       
+* temperature =  2.500e+01       
+*** BEGIN: Saved Operating Point ***                     
+.option 
++ gmindc= 1.000e-12       
+.nodeset
++ input = 0.000e+00       
++ output = 1.100e+00       
++ vdd = 1.100e+00       
++ vss = 0.000e+00       
+***   END: Saved Operating Point ***                     

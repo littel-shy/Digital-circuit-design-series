@@ -1,0 +1,6 @@
+$DATA1 SOURCE='HSPICE' VERSION='O-2018.09-SP1-1 linux64' PARAM_COUNT=0
+.TITLE '**inverter**'
+ tphl             tplh             tph              temper          
+ alter#          
+  1.410e-11        2.910e-12        8.503e-12        2.500e+01      
+1               

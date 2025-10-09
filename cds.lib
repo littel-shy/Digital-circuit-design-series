@@ -1,0 +1,12 @@
+# File Created by centos at Sat Sep 14 14:59:17 2024
+# assisted by CdsLibEditor
+DEFINE analogLib $Virtuoso_HOME/tools/dfII/etc/cdslib/artist/analogLib
+DEFINE US_8ths $Virtuoso_HOME/tools/dfII/etc/cdslib/sheets/US_8ths
+DEFINE basic $Virtuoso_HOME/tools/dfII/etc/cdslib/basic
+DEFINE cdsDefTechLib $Virtuoso_HOME/tools/dfII/etc/cdsDefTechLib
+DEFINE NCSU_TechLib_FreePDK45 $PDK45_Dir/ncsu_basekit/lib/NCSU_TechLib_FreePDK45
+DEFINE NCSU_Devices_FreePDK45 $PDK45_Dir/ncsu_basekit/lib/NCSU_Devices_FreePDK45
+DEFINE NCSU_TechLib_FreePDK15 $PDK15_Dir/cdslib/NCSU_TechLib_FreePDK15
+DEFINE NCSU_TechLib_FreePDK3 /home/centos/FreePDK3/main/syncust/NCSU_TechLib_FreePDK3
+DEFINE FreePDK3_examples /home/centos/FreePDK3/main/examples/FreePDK3_examples
+DEFINE EE213_45nm_lab1 /home/centos/EE213_lab1/EE213_45nm_lab1

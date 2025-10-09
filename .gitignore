@@ -1,0 +1,28 @@
+# Cadence Virtuoso temporary / database files
+*.log
+*.swp
+*.psf
+*.svdb
+*.cdslck
+*.simvision
+*.trn
+*.icfb
+*.oa
+*.bkp
+*.bak
+*~
+*.run
+*.bin
+*.txt~
+
+# Simulation and temp
+*_run
+*_out
+*.raw
+*.sim
+*.fsdb
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+

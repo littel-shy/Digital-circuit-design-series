@@ -1,0 +1,33 @@
+** Generated for: hspiceD
+** Generated on: Sep 25 12:20:36 2025
+** Design library name: EE213_45nm_lab1
+** Design cell name: inverter_testbench
+** Design view name: schematic
+
+
+
+.TEMP 25.0
+.OPTION
++    ARTIST=2
++    INGOLD=2
++    PARHIER=LOCAL
++    PSF=2
+
+** Library name: EE213_45nm_lab1
+** Cell name: inverter
+** View name: schematic
+.subckt inverter input output vdd vss
+m0 output input vdd vdd PMOS_VTL L=50e-9 W=400e-9 AD=9.45e-15 AS=9.45e-15 PD=300e-9 PS=300e-9 M=1
+m1 output input vss vss NMOS_VTL L=50e-9 W=90e-9 AD=9.45e-15 AS=9.45e-15 PD=300e-9 PS=300e-9 M=1
+.ends inverter
+** End of subcircuit definition.
+
+** Library name: EE213_45nm_lab1
+** Cell name: inverter_testbench
+** View name: schematic
+xi3 input output vdd vss inverter
+c0 output 0 10e-15
+v0 vdd 0 DC=vdd_val
+v1 vss 0 DC=0
+v2 input 0 PULSE 0 vdd_val 0 10e-12 10e-12 1e-9 2e-9D
+
